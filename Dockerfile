@@ -1,5 +1,5 @@
 # Gunakan Node.js LTS berbasis Debian slim (lebih mudah instal deps Chromium)
-FROM node:18-slim
+FROM node:26-slim
 
 # Install library yang dibutuhkan Puppeteer/Chromium
 RUN apt-get update && apt-get install -y \
